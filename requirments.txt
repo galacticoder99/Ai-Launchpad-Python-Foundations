@@ -6,3 +6,6 @@ requests
 scikit-learn
 tensorflow
 torch
+python-dotenv
+google-genai
+openai
