@@ -9,3 +9,7 @@ torch
 python-dotenv
 google-genai
 openai
+kagglehub
+truststore
+fastapi
+uvicorn
